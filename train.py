@@ -10,7 +10,8 @@ import peft
 import transformers
 import torch
 
-from utility import CONFIG, RUNS_DIR, prepare_model, read, rows, tokenizer, write
+from utility import CONFIG, RUNS_DIR, read, rows, write
+from model import tokenizer, prepare_model
 from training_data import encode, training_rows
 
 ATTENTION = ["q_proj", "k_proj", "v_proj", "o_proj", "in_proj_qkv",

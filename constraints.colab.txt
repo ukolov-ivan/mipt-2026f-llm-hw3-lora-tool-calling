@@ -1,1 +1,2 @@
-pyarrow<24,>=19.0.0
+# This will require runtime reload
+pyarrow>=24.0.0
