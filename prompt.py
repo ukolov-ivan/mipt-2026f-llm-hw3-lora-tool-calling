@@ -9,12 +9,6 @@ SYSTEM = (
     "unspecified optional arguments. If no listed tool fits, return []. "
     "Do not invent tools."
 )
-# SYSTEM = (
-#     "Select the tools needed to fulfill the request. Return only a JSON array of "
-#     'objects with keys "name" and "arguments". Use the exact parameter names '
-#     "and JSON types. Omit unspecified optional arguments. If no listed tool "
-#     "can fulfill the request, return []. Do not invent tools."
-# )
 MAX_NEW = 320
 
 
