@@ -1,0 +1,38 @@
+{
+    "seed": 42,
+    "about:seeds": "Two seeds per pilot so we can report mean +- range; selection uses the mean.",
+    "seeds": [
+        42,
+        123
+    ],
+    "batch": 2,
+    "accumulation": 8,
+    "learning_rate": 0.00015,
+    "about:weight_decay": "0.01 is standard for SFT.",
+    "weight_decay": 0.01,
+    "epochs": 1,
+    "pilot_size": 1500,
+    "variants": {
+        "attention8": {
+            "rank": 8,
+            "alpha": 16,
+            "target": "attention"
+        },
+        "linear8": {
+            "rank": 8,
+            "alpha": 16,
+            "target": "all-linear"
+        },
+        "linear16": {
+            "rank": 16,
+            "alpha": 32,
+            "target": "all-linear"
+        },
+        "nf4": {
+            "rank": 16,
+            "alpha": 32,
+            "target": "all-linear",
+            "quantized": true
+        }
+    }
+}
